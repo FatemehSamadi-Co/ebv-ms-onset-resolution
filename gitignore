@@ -1,0 +1,7 @@
+results_raw/
+__pycache__/
+*.pyc
+*.pdf
+*.pkl
+*.npz
+run_log.txt
