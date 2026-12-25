@@ -1,0 +1,9 @@
+span,pair,AUC
+0.3,A_cascade_a0.9 vs B_common_tuned,0.999
+0.3,C_cascade_a0.6 vs D_common_untuned,0.906
+0.5,A_cascade_a0.9 vs B_common_tuned,0.995
+0.5,C_cascade_a0.6 vs D_common_untuned,0.961
+0.5,E1_cascade_hetero_T24-8 vs B_common_tuned,0.911
+0.5,E2_cascade_hetero_T24-18 vs B_common_tuned,0.655
+0.75,A_cascade_a0.9 vs B_common_tuned,0.982
+0.75,C_cascade_a0.6 vs D_common_untuned,0.936

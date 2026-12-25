@@ -1,0 +1,6 @@
+marker,onset_T_hat,boot_CI_low,boot_CI_high,slope,resid_sd,shared_T,dBIC_separate_vs_shared,frac_boot_separate_favoured
+VCA_IgM,31.0,5.0,31.0,0.0063,1.43,28.0,-18.9,0.01
+EAD_IgG,31.0,22.0,31.0,0.0188,2.68,28.0,-18.9,0.01
+ZEBRA_IgG,12.0,3.0,26.024999999999977,0.0192,2.6,28.0,-18.9,0.01
+EBNA1_IgG,21.0,17.0,28.0,0.0663,2.89,28.0,-18.9,0.01
+ANO2_IgG,10.0,3.0,31.0,0.0552,1.75,28.0,-18.9,0.01
