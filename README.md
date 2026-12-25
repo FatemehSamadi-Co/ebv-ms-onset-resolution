@@ -47,4 +47,4 @@ Simultaneous (sup-t) bands, bootstrap for Loess intervals and event-based diseas
 این مخزن شبیه‌سازی‌ها و بازتحلیل اکتشافی دربارهٔ این است که طراحی‌های تک‌نمونه‌ای پیش‌تشخیص چه مقدار از «ترتیب شروع» نشانگرهای EBV در MS را می‌توانند تفکیک کنند. داده‌های بازسازی‌شده از شکل‌های مقاله تقریبی‌اند و عمداً در مخزن نیستند.
 
 ## License and contact
-Code: MIT (see `LICENSE`). Contact: [your name, affiliation, email]. Please report reconstruction errors or corrections.
+Code: MIT (see `LICENSE`). Contact: [Fatemeh Samadi, Fars Province Multiple Sclerosis Aid Society, Shiraz, Iran, fatemeh.samadi.research@gmail.com]. Please report reconstruction errors or corrections.
